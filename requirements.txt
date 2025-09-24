@@ -1,0 +1,6 @@
+streamlit>=1.25.0
+pandas>=1.5.0
+matplotlib>=3.7.0
+SpeechRecognition>=3.8.1     # optional: for voice input
+openai>=0.28.0              # optional: for AI budget tips
+
